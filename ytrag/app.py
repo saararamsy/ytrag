@@ -1,3 +1,4 @@
+import utils.session
 from src.data_loader import load_all_documents
 from src.embedding import EmbeddingGenerator
 from src.vectorstore import   FaissVectorStore
